@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrindLog — Gym Workout Log. Offline. Private. Free.</title>
+<meta name="description" content="GrindLog is the ad-free gym workout log with no sign-in and no cloud. Log sets in seconds, track PRs, streaks and achievements. Your data stays on your phone.">
+<style>
+  :root { --accent: #ff5722; --bg: #141210; --card: #201d1a; --text: #f2ede8; --muted: #a89f96; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { text-align: center; padding: 72px 0 40px; }
+  .logo { font-size: 64px; }
+  h1 { font-size: 44px; margin: 8px 0 4px; }
+  h1 span { color: var(--accent); }
+  .tagline { font-size: 20px; color: var(--muted); }
+  .badges { margin: 28px 0; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .badge { background: var(--accent); color: #fff; text-decoration: none; padding: 14px 26px; border-radius: 12px; font-weight: 700; }
+  .badge.soon { background: var(--card); color: var(--muted); border: 1px solid #3a352f; }
+  .pill-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+  .pill { background: var(--card); border: 1px solid #3a352f; color: var(--text); padding: 6px 14px; border-radius: 999px; font-size: 14px; }
+  section { padding: 36px 0; }
+  h2 { font-size: 26px; margin-bottom: 18px; color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid #2c2823; border-radius: 14px; padding: 18px; }
+  .card h3 { font-size: 17px; margin-bottom: 6px; }
+  .card p { font-size: 14px; color: var(--muted); }
+  .privacy-box { background: linear-gradient(135deg, #22301f, #1a241d); border: 1px solid #35502f; border-radius: 14px; padding: 24px; }
+  .privacy-box li { margin-left: 20px; margin-bottom: 6px; }
+  .support a { color: var(--accent); font-weight: 700; }
+  footer { border-top: 1px solid #2c2823; padding: 28px 0 48px; font-size: 14px; color: var(--muted); text-align: center; }
+  footer a { color: var(--muted); }
+  .disclaimer { font-size: 12px; margin-top: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">🏋️</div>
+  <h1>Grind<span>Log</span></h1>
+  <p class="tagline">Gym workout log. Offline. Private. Free.</p>
+  <div class="badges">
+    <!-- TODO: replace href with the real Play Store link after launch -->
+    <a class="badge" href="#">Get it on Google Play</a>
+    <span class="badge soon">App Store — coming soon</span>
+  </div>
+  <div class="pill-row">
+    <span class="pill">🚫 No ads</span>
+    <span class="pill">🔒 No sign-in</span>
+    <span class="pill">📵 No cloud</span>
+    <span class="pill">💸 No subscription</span>
+  </div>
+</header>
+
+<section>
+  <h2>Your gym buddy, minus the creepy parts</h2>
+  <div class="grid">
+    <div class="card"><h3>📝 Log in seconds</h3><p>Weight × reps, the set number fills itself. Drop sets, super sets, warm-ups and notes included.</p></div>
+    <div class="card"><h3>🔥 Streaks & calendar</h3><p>See every trained, rested and skipped day. Rest days keep your streak alive.</p></div>
+    <div class="card"><h3>📈 Progress graphs</h3><p>Top set, estimated 1RM and volume per session for every exercise.</p></div>
+    <div class="card"><h3>🏅 85+ achievements</h3><p>From your first workout to the Five Plate Club. PRs get celebrated properly.</p></div>
+    <div class="card"><h3>🎯 Goals</h3><p>Set a target like "Bench 100 kg" and watch the bar fill up.</p></div>
+    <div class="card"><h3>⏱️ Rest timer</h3><p>A floating timer bubble you can drag anywhere. There when you want it, gone when you don't.</p></div>
+    <div class="card"><h3>🧮 Plate calculator</h3><p>Tells you exactly which plates to load, using only the plates your gym has.</p></div>
+    <div class="card"><h3>💾 Your backups</h3><p>Export everything to a single file whenever you want. Restore it anywhere. You own your data.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="privacy-box">
+    <h2>Privacy is the whole point</h2>
+    <ul>
+      <li><strong>No account.</strong> Open the app and lift.</li>
+      <li><strong>No cloud.</strong> Every set you log stays on your phone.</li>
+      <li><strong>No tracking.</strong> No analytics, no ads, no third parties.</li>
+      <li><strong>No internet needed.</strong> Works in every basement gym.</li>
+    </ul>
+    <p style="margin-top:12px; color: var(--muted);">The full privacy policy is one paragraph long, because there is nothing to disclose. <a href="privacy.html" style="color:#7fc46f">Read it here</a>.</p>
+  </div>
+</section>
+
+<section class="support">
+  <h2>Support the grind</h2>
+  <p>GrindLog is built by one student who got tired of subscription gym apps. It's free and stays free. If it helps you, you can fuel the development:</p>
+  <p style="margin-top:10px;">
+    🥤 <a href="https://ko-fi.com/grindlog">Buy me a protein shake on Ko-fi</a>
+  </p>
+</section>
+
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="impressum.html">Impressum</a> · Contact: <a href="mailto:mhennihechmi@gmail.com">mhennihechmi@gmail.com</a></p>
+  <p class="disclaimer">GrindLog is a logging tool, not medical or training advice. Consult a doctor before starting a new training program. Train smart.</p>
+</footer>
+
+</div>
+</body>
+</html>
